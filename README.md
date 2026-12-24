@@ -1,6 +1,5 @@
 # Mayur Kulkarni
 
-**AI Engineer · Columbia MS / DAPLab · ex-Adobe AI · ex-Cisco SWE II**
 
 <p>
   <a href="https://mayursk2000.github.io/"><strong>Portfolio</strong></a> ·
