@@ -14,7 +14,7 @@ I build **LLM agents, reliable Text-to-SQL, and runtime policy enforcement**. Ex
 [Projects](#projects) · [Research & papers](#research) · [Skills](#skills) · [Coding lab](#coding)
 
 <a id="projects"></a>
-## 🚀 Projects
+##  Projects
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
